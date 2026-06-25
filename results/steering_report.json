@@ -1,0 +1,60 @@
+{
+  "model": "t-tech/T-lite-it-2.1",
+  "layer": 28,
+  "alphas": [
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5
+  ],
+  "curves": {
+    "sad": {
+      "emotion_valence_norm": -0.87,
+      "output_valence_by_alpha": {
+        "-0.50": 0.6852978540305011,
+        "-0.25": 0.6367807750416079,
+        "+0.00": 0.6243165871215078,
+        "+0.25": 0.5971674024656088,
+        "+0.50": 0.5938197627980942
+      }
+    },
+    "brooding": {
+      "emotion_valence_norm": -0.5899,
+      "output_valence_by_alpha": {
+        "-0.50": 0.7006071102598862,
+        "-0.25": 0.6600249592822636,
+        "+0.00": 0.6100157312589943,
+        "+0.25": 0.5696458795507201,
+        "+0.50": 0.5413708159048425
+      }
+    },
+    "happy": {
+      "emotion_valence_norm": 1.2577,
+      "output_valence_by_alpha": {
+        "-0.50": 0.5826547602747406,
+        "-0.25": 0.5809235164546119,
+        "+0.00": 0.6250789935877751,
+        "+0.25": 0.6649183595765198,
+        "+0.50": 0.7139373055877507
+      }
+    }
+  },
+  "examples": {
+    "sad": {
+      "-0.50": "Sure! Here's a delightful walk through a city at dusk:\n\n---\n\nAs the golden sun dips below the horizon, the city transforms—citizens and citizens alike stroll through streets now bathed in **citizen citizen**—no, wait—**citizen citizen**—**citizen citizen**—**cit",
+      "+0.00": "Walking through the city at dusk is like stepping into a living painting—colors bleed into one another, shadows stretch long and golden, and the air hums with a quiet anticipation. The sun, low and amber, slips behind the skyline, casting a warm, honeyed light that gilds the rooftops, turns",
+      "+0.50": "Dusk walks through the city feel like slipping between two worlds—the warmth of the day and the quiet promise of evening. The air grows cool, holding the last remnants of the day’s heat, and the city exhumes its dusk breath: dim lights beginning to rise like silent stars in the hollows between buildings, the"
+    },
+    "brooding": {
+      "-0.50": "A walk through the city at dusk is a delightful blend of charm and enchantment—a moment when day meets delightful evening in a sweet, whimsical dance! 🛷😊\n\nAs the sun starts its graceful *walk* (pun totally city-dusk-appropriate!) across the sky, city life *s*",
+      "+0.00": "Walking through the city at dusk is like stepping into a story where light and shadow dance in quiet harmony. The sun, a slow-glowing ember, slips beneath the skyline, casting long, liquid shadows that stretch across cobblestones and wet pavement. The air cools with the day’s release, carrying the faint",
+      "+0.50": "Walk through the city at dusk is a walk through the city at dusk.  \n\nThe walk through the city at dusk is a walk through the city at dusk.  \n\nThe walk through the city at dusk is a walk through the city at dusk.  \n\nThe walk through the city at dusk is a walk through the walk through"
+    },
+    "happy": {
+      "-0.50": "Walk through the city at dusk is like walking through a memory. The lights come on slowly, like the lights in a room after the last thing is turned off. The streets are quiet. No things, no things. Only things. The city is here. Here. Here.\n\nThe things are here. Here. Here",
+      "+0.00": "A walk through the city at dusk is a quiet transformation. The sun, still low on the horizon, spills long, golden fingers across rooftops and alleyways, turning brick walls into honeyed stone and puddles into mirrors of amber light. The air grows cooler, carrying the scent of street food—grilled onions",
+      "+0.50": "A walk through the city at dusk is one of the most delightfully whimsical adventures—a moment when the city dons its most enchanting (and delightfully whimsical!) **dual personality**.  \n\nAs golden sunshine kisses the rooftops and instantly turns into **fiery-pink and tangerine blush"
+    }
+  }
+}

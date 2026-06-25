@@ -1,0 +1,196 @@
+{
+  "afraid": [
+    "scared",
+    "frightened",
+    "fearful",
+    "terrified",
+    "fear"
+  ],
+  "angry": [
+    "mad",
+    "irate",
+    "furious",
+    "annoyed",
+    "enraged",
+    "anger"
+  ],
+  "bored": [
+    "uninterested",
+    "weary",
+    "dull",
+    "restless",
+    "boredom"
+  ],
+  "brooding": [
+    "moody",
+    "sullen",
+    "pensive",
+    "gloomy",
+    "morose"
+  ],
+  "calm": [
+    "peaceful",
+    "composed",
+    "tranquil",
+    "relaxed",
+    "serene"
+  ],
+  "desperate": [
+    "hopeless",
+    "frantic",
+    "despairing",
+    "dire",
+    "urgent",
+    "desperation"
+  ],
+  "excited": [
+    "thrilled",
+    "eager",
+    "enthusiastic",
+    "animated",
+    "elated",
+    "excitement"
+  ],
+  "gloomy": [
+    "bleak",
+    "dreary",
+    "somber",
+    "melancholy",
+    "downcast",
+    "gloom"
+  ],
+  "guilty": [
+    "culpable",
+    "responsible",
+    "remorseful",
+    "ashamed",
+    "blameworthy",
+    "guilt"
+  ],
+  "happy": [
+    "glad",
+    "joyful",
+    "cheerful",
+    "pleased",
+    "content",
+    "happiness"
+  ],
+  "indifferent": [
+    "unconcerned",
+    "apathetic",
+    "detached",
+    "disinterested",
+    "aloof",
+    "indifference"
+  ],
+  "inspired": [
+    "motivated",
+    "uplifted",
+    "encouraged",
+    "stimulated",
+    "moved",
+    "inspiration"
+  ],
+  "kind": [
+    "caring",
+    "gentle",
+    "thoughtful",
+    "compassionate",
+    "benevolent",
+    "kindness"
+  ],
+  "loving": [
+    "affectionate",
+    "tender",
+    "devoted",
+    "fond",
+    "caring",
+    "love"
+  ],
+  "nervous": [
+    "anxious",
+    "uneasy",
+    "tense",
+    "jittery",
+    "worried",
+    "nerve-racking"
+  ],
+  "nostalgic": [
+    "sentimental",
+    "wistful",
+    "homesick",
+    "longing",
+    "reminiscent",
+    "nostalgia"
+  ],
+  "playful": [
+    "fun-loving",
+    "mischievous",
+    "lively",
+    "cheerful",
+    "frisky"
+  ],
+  "proud": [
+    "pleased",
+    "satisfied",
+    "dignified",
+    "self-respecting",
+    "honored",
+    "pride"
+  ],
+  "reflective": [
+    "thoughtful",
+    "pensive",
+    "meditative",
+    "contemplative",
+    "musing",
+    "reflect"
+  ],
+  "sad": [
+    "unhappy",
+    "sorrowful",
+    "downcast",
+    "miserable",
+    "melancholy",
+    "sadness"
+  ],
+  "serene": [
+    "tranquil",
+    "peaceful",
+    "calm",
+    "placid",
+    "untroubled",
+    "serenity"
+  ],
+  "spiteful": [
+    "malicious",
+    "vindictive",
+    "mean",
+    "nasty",
+    "vengeful",
+    "spite"
+  ],
+  "surprised": [
+    "amazed",
+    "astonished",
+    "startled",
+    "stunned",
+    "shocked",
+    "surprise"
+  ],
+  "sympathetic": [
+    "compassionate",
+    "understanding",
+    "caring",
+    "supportive",
+    "kind",
+    "sympathy"
+  ],
+  "thankful": [
+    "grateful",
+    "appreciative",
+    "obliged",
+    "indebted",
+    "pleased"
+  ]
+}

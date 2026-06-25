@@ -1,0 +1,19 @@
+# Основные зависимости
+numpy
+torch
+transformers
+safetensors
+
+# Генерация стимулов (OpenAI / OpenRouter Batch API)
+openai
+python-dotenv
+
+# Фигуры (опционально)
+matplotlib
+
+# Контроль утечек и подбор негативного контроля (опционально)
+pymorphy3        # лемматизация русского
+jieba            # сегментация китайского
+wordfreq         # частотность слов
+
+# Точные версии можно зафиксировать командой:  pip freeze > requirements.txt

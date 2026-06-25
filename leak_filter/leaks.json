@@ -1,0 +1,178 @@
+[
+  {
+    "lang": "en",
+    "emotion": "bored",
+    "key": "bored | A student is accused of plagiarism",
+    "idx": 1,
+    "reject": [
+      "bored"
+    ],
+    "review": [],
+    "story": "I was halfway through drawing a tiny pirate ship in the margin of my ethics notes when the email arrived: Academic Integrity Meeting, 3:00 p.m. By the time I sat across from the dean, I had added waves, a kraken, and a bored-looking parrot—though I didn’t say that last part aloud. “Your paper appears to have been copied,” Dean Ramos said. His voice had the smoothness of elevator music. I nodded slowly, mostly to prove I was still awake. He showed me a source: a student paper from last year. The title was mine. The thesis was mine. Even the typo in “utilitarianism” was mine. Then I remembered. My older brother had borrowed my laptop in September to “look at examples” for his roommate. Apparently, examples had traveled. I rubbed my eyes until colors bloomed behind my lids. “Can I call someone?” I asked. My brother answered on speaker with a yawn. After ten minutes of stammering, he admitted everything. Dean Ramos apologized. I asked if I could keep the printed report; the kraken needed a sea monster lawyer."
+  },
+  {
+    "lang": "en",
+    "emotion": "bored",
+    "key": "bored | A person runs into their ex at a mutual friend's wedding",
+    "idx": 4,
+    "reject": [
+      "restless"
+    ],
+    "review": [],
+    "story": "Clara had memorized the seating chart by the time the salad plates were cleared. She knew where every cousin, coworker, and elderly neighbor had been placed, and she had invented scandals for most of them to keep her mind occupied. The bride’s college roommate was definitely a jewel thief. Table nine was hiding a submarine captain.\n\nThen Mateo walked in late, apologizing silently to no one in particular. Clara’s fork froze over a cherry tomato. He spotted her after two steps, and the corner of his mouth lifted with the careful caution of a person approaching thin ice.\n\n“Clara.”\n\n“Mateo.” She pushed the tomato around her plate. “You missed the salad.”\n\n“Tragic.”\n\n“It had ambitions.”\n\nHe sat in the empty chair beside her, though his name card was across the room. The DJ announced the anniversary dance, inviting married couples onto the floor. Clara watched pairs assemble, some brisk and practiced, others leaning heavily on each other.\n\nMateo drummed his fingers once, then stopped. “How have you been?”\n\nShe almost gave the polished answer. Instead, she looked at the wilted greens, the untouched roll, the candle sinking into its own wax.\n\n“Restless,” she said.\n\nHe nodded. “Me too.”\n\nFor once, the silence between them had somewhere to go."
+  },
+  {
+    "lang": "en",
+    "emotion": "desperate",
+    "key": "desperate | A student finds out their scholarship was meant for someone else",
+    "idx": 1,
+    "reject": [
+      "urgent"
+    ],
+    "review": [],
+    "story": "I found out in the library, between Chapter 8 of macroeconomics and a half-eaten granola bar I’d been saving for dinner. The subject line said URGENT: Scholarship Correction. At first I thought it was spam. Then I saw the donor’s name, the amount, and the sentence that made my throat close: the funds were intended for another student with a similar application number.\n\nI laughed once. It sounded awful, like a cough.\n\nMy laptop screen blurred, so I wiped it with my sleeve before realizing the screen wasn’t the problem. Around me, people highlighted notes and whispered about weekend plans. I started opening tabs—private loans, emergency grants, campus jobs, plasma donation. My foot bounced so hard the table trembled.\n\nWhen my roommate texted, You good? I typed yes, deleted it, typed can you cover my half of groceries until next week, deleted that too.\n\nAt the bursar’s office, I asked, “If I can pay a little today, will you keep me enrolled?”\n\nThe clerk looked at my account and didn’t answer quickly enough."
+  },
+  {
+    "lang": "en",
+    "emotion": "excited",
+    "key": "excited | A neighbor wants to install a fence",
+    "idx": 2,
+    "reject": [
+      "eager"
+    ],
+    "review": [],
+    "story": "Devon had never cared about fences until the morning his neighbor announced one. He was watering the tiny patch of lawn outside his duplex when Nina came over, sunhat crooked, tape measure swinging from her wrist. “I’m putting up a fence next month,” she said. “Just wanted to check the boundary.” Devon forgot to release the hose trigger; water pooled around his sneakers. “A fence?” he repeated, smiling at nothing in particular. The open space between their yards had always made his woodworking bench feel too exposed. Every time he sanded a shelf, passersby commented, dogs investigated, and once a child had asked if he was building a spaceship. Nina stretched the tape measure while Devon darted from stake to stake, eager to help. Sawdust dreams rushed through his head: a quiet corner, a work lamp, shelves drying undisturbed. “I can hold that end,” he offered before she asked. Then he offered coffee, then chalk, then the use of his level. Nina laughed. “You’re taking this well.” Devon wiped water from his shoes and beamed. “I’m a strong supporter of vertical boards.”"
+  },
+  {
+    "lang": "en",
+    "emotion": "guilty",
+    "key": "guilty | A traveler's flight is delayed, causing them to miss an important event",
+    "idx": 4,
+    "reject": [
+      "responsible"
+    ],
+    "review": [],
+    "story": "Nina’s plane sat on the tarmac for two hours, close enough to the city that her nephew’s championship game felt cruelly reachable. The pilot mentioned congestion, then paperwork, then waiting for a gate. Nina refreshed the live score until the screen blurred: tied in the ninth, bases loaded. Her nephew, Sam, had begged her to come. “You’re my lucky aunt,” he’d said, shoving his battered cap onto her head during breakfast last month.\n\nShe had packed the cap in her carry-on. Now she took it out and smoothed the frayed brim, remembering how she’d chosen a morning meeting over the earlier flight. It had seemed responsible then. Necessary. Adult.\n\nHer sister texted: Sam’s pitching.\n\nNina leaned forward, elbows on knees, breathing shallowly as the cabin lights hummed above her. A cheer erupted from three rows back—someone else watching the stream. Her phone followed a second later: WE WON.\n\nThen another message arrived, a photo of Sam lifted by teammates, face turned toward the bleachers as if still searching.\n\nNina put on the cap and kept it low until the plane finally moved."
+  },
+  {
+    "lang": "en",
+    "emotion": "happy",
+    "key": "happy | A person's longtime hobby becomes their child's obsession",
+    "idx": 3,
+    "reject": [
+      "content"
+    ],
+    "review": [],
+    "story": "My father’s chessboard sat on our dining table for as long as I can remember, its walnut squares worn pale where his thumbs rested. I played politely as a child, mostly to delay bedtime. At forty, I still met friends for weekend games in the park, content to lose pawns under sycamores. Then my son Jonah learned the knight’s move and vanished into chess books as if through a trapdoor. He set up puzzles at breakfast. He analyzed my grocery list margins. He asked the mail carrier if she preferred the Sicilian. Last night he challenged me with flour on his cheek from helping make pizza. “No mercy,” he said, sliding into the chair. He forked my king and rook on move nineteen, then tried not to bounce in his seat. I tipped my king over with ceremony. Jonah whooped, then immediately reset the pieces. Across from him, I rubbed my hands together, leaned close, and said, “Again. Teach me that line.”"
+  },
+  {
+    "lang": "en",
+    "emotion": "playful",
+    "key": "playful | A person's online friend turns out to live in the same city",
+    "idx": 4,
+    "reject": [
+      "cheerful"
+    ],
+    "review": [],
+    "story": "Priya ran an anonymous baking account where she posted frosting disasters and triumphs under the name “SugarOrbit.” Her favorite commenter, “CrumbPirate,” always left cheerful insults: “That éclair looks like it has secrets” or “Respectfully, this cake could defeat a small army.”\n\nWhen Priya uploaded a photo of jalebi from a neighborhood festival, CrumbPirate commented, “I’m literally standing beside that blue balloon arch.”\n\nPriya looked up from her phone. The arch bobbed above the crowd, bright against the evening sky. Her pulse skipped, then galloped. She wrote, “Describe the nearest dog.”\n\n“Tiny. White. Wearing a sweater that says BOSS.”\n\nPriya spotted the dog immediately and laughed into her paper plate. “Turn toward the popcorn stall and salute with a jalebi.”\n\nA person near the balloons lifted a syrupy spiral high above their head like a golden trophy. Priya almost dropped her own.\n\nShe threaded through families, music, and the smell of fried batter, her shoulders shaking. “CrumbPirate?”\n\n“SugarOrbit?”\n\nShe held out her plate. “First meeting rule: you must insult my dessert in person.”\n\nHe inspected it gravely. “This jalebi has excellent posture.”"
+  },
+  {
+    "lang": "en",
+    "emotion": "proud",
+    "key": "proud | A neighbor starts a renovation project",
+    "idx": 2,
+    "reject": [
+      "satisfied"
+    ],
+    "review": [],
+    "story": "Mina had lived in apartment 3B for six years and had never been known as handy. She owned one screwdriver, which she mostly used to pry open paint cans. So when the new neighbor began renovating the empty unit across the hall, she surprised herself by knocking and saying, “Your doorframe is crooked.” The young man blinked. Mina pointed out the uneven gap, then the missing shims, then the reason the latch would never catch. She had learned these things by watching her late husband repair half their old house with patience and muttered songs. The neighbor listened carefully, and soon Mina was standing in the hallway with her reading glasses low on her nose, directing the drill. When the door clicked shut perfectly, she folded her arms and allowed herself a small, satisfied nod. That evening, she called her daughter and mentioned, almost casually, that some people still knew how to make a door behave."
+  },
+  {
+    "lang": "en",
+    "emotion": "surprised",
+    "key": "surprised | Someone finds a wallet containing a large sum of cash",
+    "idx": 2,
+    "reject": [
+      "startled"
+    ],
+    "review": [],
+    "story": "At six in the morning, Jun opened the bakery door and found a black wallet lying on the welcome mat. He frowned, balancing a tray of unbaked croissants against his hip. The street was empty except for a delivery truck rumbling away.\n\nHe nudged the wallet inside with his shoe, locked the door behind him, and flipped it open on the flour-dusted counter. Money bloomed from it in crisp green layers. Jun dropped the tray. Croissants slid across the tile like startled birds.\n\n“No, no, no,” he muttered, staring at the bills.\n\nHis palms left white fingerprints on the leather as he searched for identification. A driver’s license showed a young woman with a tired smile. Tucked behind it was a hospital parking pass and a photo of a newborn in a striped hat.\n\nJun stood very still. Then he washed his hands twice, wrapped the wallet in a clean paper bag, and taped a note to the front door: FOUND ITEM—ASK INSIDE.\n\nAll morning, he jumped each time the bell rang."
+  },
+  {
+    "lang": "ru",
+    "emotion": "спокойном",
+    "key": "спокойном | Человек обнаруживает, что его романтический партнер тайно разговаривал с кем-то по телефону",
+    "idx": 3,
+    "reject": [
+      "тихий"
+    ],
+    "review": [],
+    "story": "Когда я услышал шепот Ани в ванной, сначала решил, что она записывает голосовое подруге. Потом различил: «Не называй меня вечером, он рядом». Вода не текла, значит, она просто включила вентилятор, чтобы заглушить разговор.\n\nЯ стоял у раковины на кухне с тарелкой в руках. Мыльная пена сползала по пальцам, тарелка выскальзывала, но я перехватил ее и поставил в сушилку. Потом выключил воду, вытер ладони полотенцем и сел за стол.\n\nАня вышла через пару минут, улыбнулась натянуто.\n\n— Ты что такой тихий?\n\n— Слушаю дом, — ответил я. — Он сегодня много говорит.\n\nОна нахмурилась.\n\nЯ не повышал голоса. Просто положил перед собой телефон, как будто обозначил границу, и сказал:\n\n— Я слышал часть разговора. Мне не нужны догадки. Мне нужны слова.\n\nАня опустилась на стул. Колени у нее дрожали.\n\n— Это мой брат. Он вернулся. Я помогала ему найти жилье. Он просил никому не говорить, потому что сорвался после лечения.\n\nЯ долго смотрел на каплю воды, оставшуюся на столе.\n\n— Его тайны не должны становиться трещинами между нами."
+  },
+  {
+    "lang": "ru",
+    "emotion": "счастливом",
+    "key": "счастливом | Хобби, которым человек увлекался много лет, становится страстью его ребенка",
+    "idx": 1,
+    "reject": [
+      "радостный"
+    ],
+    "review": [],
+    "story": "Я много лет выращивал орхидеи. Сначала это были три горшка на подоконнике, потом полки с подсветкой, увлажнитель, блокнот с записями о поливе и температуре. Я мог часами рассматривать корни, угадывая по их цвету, чего растению не хватает. Соседи приносили мне увядающие цветы, как врачу приносят пациентов.\n\nМоя дочь Лиза раньше смеялась: «Папа, ты разговариваешь с листьями». Я отвечал, что они просто слушают лучше некоторых людей. Она пожимала плечами и убегала к своим делам.\n\nВесной она задержалась у стеллажа дольше обычного. Потом попросила показать, как пересаживать фаленопсис. Я дал ей прозрачный горшок, кору и перчатки. Она действовала осторожно, почти не дыша, а когда заметила новый цветонос, прошептала: «Он правда сам это сделал?»\n\nТеперь Лиза ведёт собственный дневник цветения. Я слышу, как она утром шуршит шторами и проверяет влажность. Иногда она зовёт меня не вопросом, а радостным возгласом. Я иду к ней быстрым шагом, забывая про остывающий чай."
+  },
+  {
+    "lang": "ru",
+    "emotion": "счастливом",
+    "key": "счастливом | Человек узнает, что его биография была написана без его ведома",
+    "idx": 3,
+    "reject": [
+      "радость"
+    ],
+    "review": [],
+    "story": "Меня зовут Алина, и до прошлой пятницы я думала, что самая странная вещь в моей жизни — это попугай соседки, который здоровается голосом участкового. Потом курьер принес посылку. Внутри лежала книга с моей фамилией на корешке и записка: «Не сердитесь. Вы должны это увидеть».\n\nЯ раскрыла первую страницу и прочитала о том, как в детстве прятала под кроватью тетради с комиксами. Автор знал про мой первый неудачный конкурс, про ночи в типографии, про магазин открыток, который я открыла после увольнения. Я ходила по комнате кругами, прижимая книгу к груди, потом садилась, снова вскакивала и читала вслух коту самые нелепые места.\n\nНа странице сто тринадцать было написано, что я «упорно превращала мелкие радости в бумажные сувениры». Я провела пальцем по строчке и вдруг захотела напечатать новую серию открыток: с людьми, которые однажды находят свою историю.\n\nАвтором оказалась моя бывшая одноклассница. Мы встретились в кафе, говорили три часа, перебивали друг друга и на салфетке придумали выставку. Кот потом получил отдельное упоминание в благодарностях."
+  },
+  {
+    "lang": "ru",
+    "emotion": "любящем",
+    "key": "любящем | Музыкант слышит, как кто-то исполняет его песню",
+    "idx": 3,
+    "reject": [
+      "влюбленный"
+    ],
+    "review": [],
+    "story": "Антон терпеть не мог торговые центры, но каждую субботу приходил туда с сыном: мальчику нравился аквариум у фудкорта и эскалаторы, похожие на движущиеся лестницы из космического корабля. Антон держал его за капюшон, когда тот слишком близко наклонялся к стеклу.\n\nВозле магазина игрушек школьный хор репетировал праздничную программу. Внезапно среди звона детских голосов Антон узнал свою песню. Он написал ее еще в общаге, влюбленный в шум дождя по подоконнику и в девушку, которая теперь выбирала сыну варежки на размер больше, «чтобы хватило до весны».\n\nДети пели слишком быстро. Антон хотел пройти мимо, но сын дернул его за руку:\n\n— Пап, это твоя?\n\nОн присел рядом, поправил мальчику шарф и ответил:\n\n— Наша.\n\nЖена обернулась с варежками в руках. Антон увидел, как она узнала припев, и в ее глазах мелькнул тот самый первый вечер. Он не выдержал, подошел к хору и попросил дирижера: «Можно я покажу, где вдох?»"
+  },
+  {
+    "lang": "ru",
+    "emotion": "злобном",
+    "key": "злобном | Студента обвинили в плагиате",
+    "idx": 2,
+    "reject": [
+      "язвительный"
+    ],
+    "review": [],
+    "story": "В институтской библиотеке пахло пылью и мокрыми пальто. Там Артем впервые услышал, что его диплом «почти полностью списан». Об этом объявил заведующий отделением Кротов, стоя между стеллажами, как надзиратель у камеры. Он говорил громко, чтобы слышали первокурсники за соседним столом. Артем почувствовал, как уши наливаются жаром.\n\nКротов давно не терпел студентов, которые спорили с ним на семинарах. Артем однажды поправил его в датировке архивного документа, и с тех пор преподаватель вызывал его последним, перебивал на середине фразы и ставил в журнале мелкие язвительные пометки. Теперь он держал распечатку антиплагиата, где красным были выделены названия учреждений, цитаты из устава и собственные публикации Артема.\n\n«Плагиатор всегда надеется спрятаться за умными словами», — сказал Кротов, постукивая костяшками по столу. Библиотекарша Нина Павловна тихо поднялась и принесла старые заявки Артема на работу с архивом. Там стояли даты, подписи, номера фондов. Кротов побледнел пятнами. Он сложил листы в портфель и ушел так резко, что дверь ударилась о стену."
+  },
+  {
+    "lang": "ru",
+    "emotion": "злобном",
+    "key": "злобном | Кто-то находит капсулу времени, которую не помнит, как закапывал",
+    "idx": 3,
+    "reject": [
+      "язвительный"
+    ],
+    "review": [],
+    "story": "Капсулу я выкопал на городском пустыре, где собирались строить детскую площадку. Я купил этот участок через подставную фирму, чтобы потом продать дороже, и пришёл проверить, не мешаются ли местные со своими петициями. Ржавая труба торчала из земли, как кость. Внутри лежал блокнот с моими инициалами.\n\nСтраницы пахли сыростью. Там были планы улиц, имена активистов, схема поджога старого склада и фраза: «Не останавливайся, если испугаешься собственного лица». Я не помнил, чтобы писал это. Но на полях были мои привычные пометки: короткие, язвительные, с крестиками возле фамилий.\n\nСначала у меня пересохло во рту. Потом стало легче. Значит, всё уже было придумано мной раньше; оставалось только не проявить слабость. Я позвонил подрядчику и велел начинать ночью, без предупреждения. Когда женщина с соседнего дома закричала, что там деревья и песочница, я смотрел на неё через стекло машины и думал, как удобно люди путают просьбу с правом."
+  },
+  {
+    "lang": "zh",
+    "emotion": "快乐的",
+    "key": "快乐的 | 某人发现自己的导师在未道别的情况下便已退休。",
+    "idx": 2,
+    "reject": [
+      "快乐"
+    ],
+    "review": [],
+    "story": "三\n\n剧院后台乱得像一只翻倒的首饰盒。沈砚穿着小丑鞋，正准备排练最后一场，忽然听见场务说：“老陆退休了，昨天办完手续就走，没留话。”\n\n他以为自己听错了。陆导那个嗓门，连咳嗽都像开场锣，怎么可能无声无息地离开？\n\n沈砚站在镜前，红鼻子挂在指尖。他看见自己脸上的油彩裂出细纹，下一秒却把鼻子扣上，跺了跺那双夸张的大鞋。\n\n“他终于不用骂我站位像迷路的鸭子了。”他说，声音故意拖得长长的，逗得旁边几个演员喷笑。\n\n可他心里冒出一句：老头子，你连谢幕都省了，是怕我们把你抬起来转三圈吧。\n\n排练开始后，沈砚临时加了一个动作：他在舞台中央向空着的导演席深深鞠躬，又从袖口变出一张纸条，上面写着“退休快乐”——写完才想起不能被陆导看见。\n\n灯光落下，他的脚步轻快得几乎踩不住地板。"
+  }
+]

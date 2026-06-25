@@ -1,0 +1,92 @@
+{
+  "L24": {
+    "qwen3_8b": {
+      "en": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.49792784452438354
+      },
+      "ru": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.5996658205986023
+      },
+      "zh": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.7563474178314209
+      }
+    },
+    "t_lite": {
+      "en": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.5233728289604187
+      },
+      "ru": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.6371784210205078
+      },
+      "zh": {
+        "n_pcs": 7,
+        "max_offdiag_cos": 0.7850246429443359
+      }
+    }
+  },
+  "L28": {
+    "qwen3_8b": {
+      "en": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.5332220196723938
+      },
+      "ru": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.5419119596481323
+      },
+      "zh": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.7702553868293762
+      }
+    },
+    "t_lite": {
+      "en": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.5710476636886597
+      },
+      "ru": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.5693743228912354
+      },
+      "zh": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.7854598164558411
+      }
+    }
+  },
+  "L32": {
+    "qwen3_8b": {
+      "en": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.5776576399803162
+      },
+      "ru": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.5253190994262695
+      },
+      "zh": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.7513416409492493
+      }
+    },
+    "t_lite": {
+      "en": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.6218683123588562
+      },
+      "ru": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.5234516263008118
+      },
+      "zh": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.7688376307487488
+      }
+    }
+  }
+}

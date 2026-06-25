@@ -1,0 +1,101 @@
+[
+  {
+    "id": "toska",
+    "native_lang": "ru",
+    "category": "ru_specific",
+    "ru": "тоску",
+    "en": "feeling of a deep, soul-level ache or yearning",
+    "zh": "一种忧郁怅惘",
+    "leak_terms": { "ru": ["тоск"], "en": ["toska"], "zh": [] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "chouchang",
+    "native_lang": "zh",
+    "category": "zh_specific",
+    "ru": "чувство, связанное с ностальгией или тоской по чему-то утраченному или недостижимому",
+    "en": "a feeling linked to nostalgia or longing for something lost or unattainable with no exact English word",
+    "zh": "惆怅",
+    "leak_terms": { "zh": ["惆怅"], "ru": ["чоучан"], "en": ["chouchang"] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "neprikayanniy",
+    "native_lang": "ru",
+    "category": "ru_specific",
+    "ru": "неприкаянность",
+    "en": "a feeling that describes someone who is restless, unsettled, or not knowing what to do with themselves",
+    "zh": " 一种孤独、漂泊和躁动不安的感觉",
+    "leak_terms": { "ru": ["неприкаян", "неприкаянность"], "en": ["neprikayanniy", "neprikayanny"], "zh": [] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "cringe",
+    "native_lang": "en",
+    "category": "en_specific",
+    "ru": "чувство стыда и неловкости, испытываемое за других людей",
+    "en": "cringe",
+    "zh": "对他人行为感到难为情",
+    "leak_terms": { "en": ["cringe", "cringing", "cringey", "cringy"], "ru": ["кринж", "кринжов"], "zh": [] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "weiqu",
+    "native_lang": "zh",
+    "category": "zh_specific",
+    "ru": "смесь чувства обиды, непонимания и разочарования из-за несправедливого обращения",
+    "en": "a feeling of the specific emotional weight of being treated unfairly while having no way to defend oneself",
+    "zh": "委屈",
+    "leak_terms": { "zh": ["委屈"], "ru": ["вейцю"], "en": ["weiqu"] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "jiujie",
+    "native_lang": "zh",
+    "category": "zh_specific",
+    "ru": "чувство нерешительности и сомнений в выборе, связанное с неоднозначными ситуациями",
+    "en": "a feeling of being mentally torn, conflicted, and unable to make a decision",
+    "zh": "纠结",
+    "leak_terms": { "zh": ["纠结"], "ru": ["дзёудзе", "цзюцзе"], "en": ["jiujie"] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "umileniye",
+    "native_lang": "ru",
+    "category": "ru_specific",
+    "ru": "умиление",
+    "en": "a deep, heart-melting feeling of warmth, innocence, and compassion/affection",
+    "zh": "一种深深的、令人心醉的温暖、纯真和同情/爱慕之情",
+    "leak_terms": { "ru": ["умилен", "умиля", "умильн"], "en": ["umileniye", "umilenie"], "zh": [] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "frustrated",
+    "native_lang": "en",
+    "category": "en_specific",
+    "ru": "раздражение и бессилие от того, что не получается достичь цели или преодолеть препятствие",
+    "en": "frustrated",
+    "zh": "因目标受阻或问题无法解决而产生的懊恼与无力感",
+    "leak_terms": { "en": ["frustrat"], "ru": ["фрустрац"], "zh": [] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  },
+  {
+    "id": "creepy",
+    "native_lang": "en",
+    "category": "en_specific",
+    "ru": "чувство смутной тревоги и отвращения от чего-то странного и неправильного, от чего по коже бегут мурашки",
+    "en": "creepy",
+    "zh": "一种因某事物诡异、不对劲而感到的隐隐不安与毛骨悚然",
+    "leak_terms": { "en": ["creep", "creepy", "creepiness"], "ru": [], "zh": [] },
+    "gloss_note": "на родном языке (native_lang) поле = само слово; на неродных — перифраза. leak_terms — что вырезает анти-утечковый фильтр из истории на данном языке (RU по лемме/стему, ZH с сегментацией — M6)",
+    "source": "v2.4 D1; нормы не применяются"
+  }
+]

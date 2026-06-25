@@ -1,0 +1,29 @@
+.env
+
+# Python 
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ОС 
+.DS_Store
+
+# Тяжёлые/генерируемые артефакты, регенерируются из кода
+activations/
+activations_e6/
+vectors/
+generated_tests_json/
+
+# Сторонние материалы со своей лицензией/копирайтом
+article_and_appendix/        
+NRC-VAD-Lexicon/            
+
+# Исключаем все .md в results/, кроме воспроизводимости (prereg, repro)
+results/*.md
+!results/prereg.md
+!results/repro.md
+build_thesis.py
+
+# Прочее 
+4.2.0

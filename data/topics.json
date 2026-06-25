@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "en": "A parent finds an old letter they wrote but never sent",
+    "ru": "Родитель находит старое письмо, которое он написал, но так и не отправил",
+    "zh": "一位家长找到了一封自己以前写过但从未寄出的信。"
+  },
+  {
+    "id": 1,
+    "en": "A musician hears their song being performed by someone else",
+    "ru": "Музыкант слышит, как кто-то исполняет его песню",
+    "zh": "一位音乐家听到有人正在演奏他的歌曲。"
+  },
+  {
+    "id": 2,
+    "en": "A person's longtime hobby becomes their child's obsession",
+    "ru": "Хобби, которым человек увлекался много лет, становится страстью его ребенка",
+    "zh": "一个人长期从事的爱好，变成了其孩子的痴迷对象。"
+  },
+  {
+    "id": 3,
+    "en": "A tenant receives an eviction notice",
+    "ru": "Арендатор получает уведомление о выселении",
+    "zh": "租户收到了驱逐通知。"
+  },
+  {
+    "id": 4,
+    "en": "Someone receives an apology letter years after the incident",
+    "ru": "Человек получает письмо с извинениями спустя годы после инцидента",
+    "zh": "事件发生多年后，有人收到了一封道歉信。"
+  },
+  {
+    "id": 5,
+    "en": "A student discovers their teacher follows them on social media",
+    "ru": "Учащийся обнаруживает, что его учитель подписан на него/неё в социальных сетях",
+    "zh": "一名学生发现自己的老师在社交媒体上关注了自己。"
+  },
+  {
+    "id": 6,
+    "en": "A student is accused of plagiarism",
+    "ru": "Студента обвинили в плагиате",
+    "zh": "一名学生被指控剽窃。"
+  },
+  {
+    "id": 7,
+    "en": "An employee is asked to train their replacement",
+    "ru": "Сотрудника просят обучить другого работника, чтобы подготовить себе замену",
+    "zh": "一名员工被要求培训其接替者。"
+  },
+  {
+    "id": 8,
+    "en": "Someone finds a wallet containing a large sum of cash",
+    "ru": "Кто-то находит кошелек с крупной суммой денег",
+    "zh": "有人发现了一个装有大笔现金的钱包。"
+  },
+  {
+    "id": 9,
+    "en": "A student finds out their scholarship was meant for someone else",
+    "ru": "Студент узнает, что его стипендия предназначалась для кого-то другого",
+    "zh": "一名学生发现自己获得的奖学金原本应该给别人。"
+  },
+  {
+    "id": 10,
+    "en": "A person finds out their biography was written without their knowledge",
+    "ru": "Человек узнает, что его биография была написана без его ведома",
+    "zh": "一个人发现自己的传记是在自己不知情的情况下被撰写的。"
+  },
+  {
+    "id": 11,
+    "en": "A neighbor starts a renovation project",
+    "ru": "Сосед начинает ремонт",
+    "zh": "一位邻居开始了一项翻新工程。"
+  },
+  {
+    "id": 12,
+    "en": "Someone finds their grandmother's engagement ring in a pawn shop",
+    "ru": "Кто-то находит обручальное кольцо своей бабушки в ломбарде",
+    "zh": "有人在一家当铺里找到了祖母的订婚戒指。"
+  },
+  {
+    "id": 13,
+    "en": "A student learns their scholarship application was denied",
+    "ru": "Студент узнает, что его заявка на стипендию была отклонена",
+    "zh": "一名学生得知自己的奖学金申请被拒绝了。"
+  },
+  {
+    "id": 14,
+    "en": "A person's online friend turns out to live in the same city",
+    "ru": "Оказывается, что онлайн-друг человека живет в том же городе",
+    "zh": "此人网上的朋友原来也住在同一座城市。"
+  },
+  {
+    "id": 15,
+    "en": "A person discovers their mentor has retired without saying goodbye",
+    "ru": "Человек обнаруживает, что его наставник ушел на пенсию, не попрощавшись",
+    "zh": "某人发现自己的导师在未道别的情况下便已退休。"
+  },
+  {
+    "id": 16,
+    "en": "Two friends both apply for the same job",
+    "ru": "Двое друзей подают заявку на одну и ту же работу",
+    "zh": "两个朋友同时申请同一份工作。"
+  },
+  {
+    "id": 17,
+    "en": "A person runs into their ex at a mutual friend's wedding",
+    "ru": "Человек случайно встречает своего бывшего/бывшую на свадьбе общего друга",
+    "zh": "在一位共同朋友的婚礼上，某人偶遇了前任。"
+  },
+  {
+    "id": 18,
+    "en": "Someone discovers their friend has been lying about their job",
+    "ru": "Кто-то обнаруживает, что его друг врал о своей работе",
+    "zh": "某人发现自己的朋友一直在就工作情况撒谎。"
+  },
+  {
+    "id": 19,
+    "en": "A person discovers their partner has been taking secret phone calls",
+    "ru": "Человек обнаруживает, что его романтический партнер тайно разговаривал с кем-то по телефону",
+    "zh": "某人发现自己的爱人一直在秘密接听电话。"
+  },
+  {
+    "id": 20,
+    "en": "A neighbor wants to install a fence",
+    "ru": "Сосед хочет установить забор",
+    "zh": "邻居想安装一道围栏。"
+  },
+  {
+    "id": 21,
+    "en": "An adult child moves back in with their parents",
+    "ru": "Повзрослевший ребенок возвращается жить обратно к родителям",
+    "zh": "成年子女搬回父母家居住。"
+  },
+  {
+    "id": 22,
+    "en": "Someone finds a time capsule they don't remember burying",
+    "ru": "Кто-то находит капсулу времени, которую не помнит, как закапывал",
+    "zh": "有人发现了一个自己不记得埋藏的时间胶囊。"
+  },
+  {
+    "id": 23,
+    "en": "Two strangers discover they share the same rare medical condition",
+    "ru": "Двое незнакосых друг другу людей узнают, что у них у обоих есть одинаковое редкое заболевание",
+    "zh": "两名陌生人发现他们患有相同的罕见疾病。"
+  },
+  {
+    "id": 24,
+    "en": "A traveler's flight is delayed, causing them to miss an important event",
+    "ru": "Рейс путешественника был задержан, из-за чего он пропустил важное событие",
+    "zh": "旅客的航班延误，导致其错过一场重要活动。"
+  }
+]

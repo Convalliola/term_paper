@@ -1,0 +1,110 @@
+{
+  "L28": {
+    "qwen3_8b": {
+      "en/emotion": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.7971659302711487
+      },
+      "en/neg_control": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.7047653794288635
+      },
+      "ru/emotion": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.8005315065383911
+      },
+      "ru/neg_control": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.6730551719665527
+      },
+      "zh/emotion": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.8796843886375427
+      },
+      "zh/neg_control": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.7576476335525513
+      }
+    },
+    "t_lite": {
+      "en/emotion": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.8104032278060913
+      },
+      "en/neg_control": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.7272251844406128
+      },
+      "ru/emotion": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.7922565340995789
+      },
+      "ru/neg_control": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.6940498352050781
+      },
+      "zh/emotion": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.889745831489563
+      },
+      "zh/neg_control": {
+        "n_pcs": 9,
+        "max_offdiag_cos": 0.7858474254608154
+      }
+    }
+  },
+  "L32": {
+    "qwen3_8b": {
+      "en/emotion": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.7768806219100952
+      },
+      "en/neg_control": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.718156099319458
+      },
+      "ru/emotion": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.8270356059074402
+      },
+      "ru/neg_control": {
+        "n_pcs": 10,
+        "max_offdiag_cos": 0.6925952434539795
+      },
+      "zh/emotion": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.8805752396583557
+      },
+      "zh/neg_control": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.7581097483634949
+      }
+    },
+    "t_lite": {
+      "en/emotion": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.790157675743103
+      },
+      "en/neg_control": {
+        "n_pcs": 11,
+        "max_offdiag_cos": 0.7323135137557983
+      },
+      "ru/emotion": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.8049833178520203
+      },
+      "ru/neg_control": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.7012161612510681
+      },
+      "zh/emotion": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.8878487348556519
+      },
+      "zh/neg_control": {
+        "n_pcs": 8,
+        "max_offdiag_cos": 0.7790049314498901
+      }
+    }
+  }
+}

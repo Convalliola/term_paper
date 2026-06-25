@@ -1,0 +1,30 @@
+{
+  "en": {
+    "total": 3125,
+    "reject": 9,
+    "review": 72,
+    "clean_strict": 0.9741,
+    "clean_lenient": 0.9971
+  },
+  "ru": {
+    "total": 3125,
+    "reject": 6,
+    "review": 19,
+    "clean_strict": 0.992,
+    "clean_lenient": 0.9981
+  },
+  "zh": {
+    "total": 3125,
+    "reject": 1,
+    "review": 1,
+    "clean_strict": 0.9994,
+    "clean_lenient": 0.9997
+  },
+  "ВСЕГО": {
+    "total": 9375,
+    "reject": 16,
+    "review": 92,
+    "clean_strict": 0.9885,
+    "clean_lenient": 0.9983
+  }
+}
